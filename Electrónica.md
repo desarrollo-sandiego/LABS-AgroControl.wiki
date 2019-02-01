@@ -50,9 +50,11 @@ The sensor has 3 wires:
 *   Yellow: 1-Wire Data 
   
   In order to use the DS18B20 properly, two libraries will be necessary: (Install both libraries in your Arduino IDE Library depository)
-1.     1- OneWire  https://github.com/adafruit/ESP8266-Arduino/tree/esp8266/libraries/OneWire
-1.     2 - DallasTemperature https://github.com/milesburton/Arduino-Temperature-Control-Library
+
+1. OneWire  [https://github.com/adafruit/ESP8266-Arduino/tree/esp8266/libraries/OneWire](https://github.com/adafruit/ESP8266-Arduino/tree/esp8266/libraries/OneWire)
+2. DallasTemperature [https://github.com/milesburton/Arduino-Temperature-Control-Library](https://github.com/milesburton/Arduino-Temperature-Control-Library)
  
+
 
 **LEDs**
 
