@@ -70,3 +70,7 @@ The sensor has 3 wires:
 * WHITE: Sensor Read Button (To update sensors, "light on" the OLED and present data 
 
 
+***
+
+
+### [pagina de configuración BLINK](https://github.com/desarrollo-sandiego/LABS-AgroControl/wiki/Software-BlinkAPP)
